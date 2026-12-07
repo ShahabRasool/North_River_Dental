@@ -1,0 +1,40 @@
+/* Custom CSS: only keyframes and states that Tailwind utilities can't express. */
+html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; }
+
+/* Hero background slider: cross-fade with a slow zoom (Ken Burns) */
+.hero-slide { opacity: 0; transform: scale(1.1); transition: opacity 1.4s ease, transform 8s ease-out; }
+.hero-slide.is-active { opacity: 1; transform: scale(1); }
+
+/* Scroll reveal */
+[data-reveal] { opacity: 0; transform: translateY(28px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.8,.2,1); transition-delay: calc(var(--i, 0) * 90ms); }
+[data-reveal].is-visible { opacity: 1; transform: none; }
+
+/* Hero headline entrance */
+.rise { opacity: 0; animation: rise .9s cubic-bezier(.2,.8,.2,1) forwards; animation-delay: calc(var(--i, 0) * 140ms); }
+@keyframes rise { from { opacity: 0; transform: translateY(36px); } to { opacity: 1; transform: none; } }
+
+/* Marquee */
+.marquee-track { animation: marquee 30s linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+
+/* Live-status pulse */
+.pulse-dot { animation: pulse 2s infinite; }
+@keyframes pulse { 70% { box-shadow: 0 0 0 12px rgba(125,255,176,0); } 100% { box-shadow: 0 0 0 0 rgba(125,255,176,0); } }
+
+/* Slider progress bar (restarts each slide) */
+.progress-fill { animation: fill var(--dur, 6s) linear forwards; }
+@keyframes fill { from { width: 0; } to { width: 100%; } }
+
+/* Floating chip */
+.float { animation: float 6s ease-in-out infinite; }
+@keyframes float { 50% { transform: translateY(-10px); } }
+
+/* Radio "segment" buttons in the appointment form */
+.seg input:checked + span { background: #082b45; color: #fff; border-color: #082b45; }
+.seg input:focus-visible + span { outline: 3px solid #ffb23e; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  [data-reveal], .rise { opacity: 1; transform: none; }
+}

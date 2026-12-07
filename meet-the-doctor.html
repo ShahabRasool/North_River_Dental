@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meet Dr. Alexander Dozier | North River Dental, Sherwood AR</title>
+  <meta name="description" content="Meet Dr. Alexander Dozier, general dentist at North River Dental in Sherwood, Arkansas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS v4 (browser build). Brand tokens are defined below. -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-deep: #082b45;   /* river navy */
+      --color-river: #1478b8;  /* river blue */
+      --color-sky: #4fb3e8;    /* light water */
+      --color-foam: #eaf5fb;   /* pale background */
+      --color-sun: #ffb23e;    /* call-to-action amber */
+      --color-ink: #0c2233;    /* body text */
+      --font-display: "Bricolage Grotesque", "Trebuchet MS", sans-serif;
+      --font-sans: "Hanken Grotesk", "Segoe UI", Arial, sans-serif;
+    }
+    @layer base {
+      body { font-family: var(--font-sans); color: var(--color-ink); }
+      h1, h2, h3 { font-family: var(--font-display); }
+      :focus-visible { outline: 3px solid var(--color-sun); outline-offset: 3px; border-radius: 8px; }
+    }
+  </style>
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="bg-white text-lg antialiased">
+  <div id="site-header-slot"></div>
+
+  <main>
+    <section class="relative isolate overflow-hidden bg-deep pb-24 pt-40 text-white">
+      <img src="assets/dr-alexander-dozier.jpg" alt="Dr. Alexander Dozier" class="absolute inset-0 -z-20 h-full w-full object-cover object-[70%_20%]">
+      <div class="absolute inset-0 -z-10 bg-linear-to-r from-deep via-deep/85 to-deep/10"></div>
+      <div class="mx-auto max-w-7xl px-5 lg:px-10">
+        <p class="rise text-sky" style="--i:0">General dentist</p>
+        <h1 class="rise mt-2 text-5xl font-bold leading-[1.05] tracking-tight sm:text-7xl" style="--i:1">Dr. Alexander Dozier</h1>
+        <p class="rise mt-6 max-w-xl text-xl text-white/80" style="--i:2">Practicing at North River Dental in Sherwood with an individualized approach to patient care.</p>
+        <a href="index.html#appointment" class="rise mt-9 inline-flex items-center gap-2 rounded-full bg-sun px-7 py-4 font-bold text-deep shadow-lg shadow-amber-500/30 transition hover:-translate-y-1 hover:bg-amber-400" style="--i:3">Request an appointment with Dr. Dozier <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+      </div>
+    </section>
+
+    <section class="py-24">
+      <div class="mx-auto grid max-w-7xl gap-14 px-5 lg:grid-cols-2 lg:px-10">
+        <div data-reveal>
+          <h2 class="text-4xl font-extrabold tracking-tight">Training and experience.</h2>
+          <p class="mt-5 text-slate-600">At North River Dental, Dr. Dozier takes an individualized approach to patient care. His practice includes all facets of general dentistry: cosmetic and restorative procedures, extraction therapy, bone grafting, dental implant placement and restoration, and endodontic therapy.</p>
+          <p class="mt-4 text-slate-600">During his time at UAMS, Dr. Dozier received additional training in fixed prosthodontics, dental implant therapy, surgical procedures and bone grafting, as well as the management of medically compromised patients.</p>
+        </div>
+        <ol class="space-y-5" data-reveal>
+          <li class="rounded-3xl border border-sky/30 p-7 transition hover:-translate-y-1 hover:shadow-xl hover:shadow-river/10"><span class="font-semibold text-river">Undergraduate</span><h3 class="mt-1 text-xl font-bold">Arkansas State University</h3><p class="text-slate-600">Bachelor's degree in biological sciences.</p></li>
+          <li class="rounded-3xl border border-sky/30 p-7 transition hover:-translate-y-1 hover:shadow-xl hover:shadow-river/10"><span class="font-semibold text-river">Dental school</span><h3 class="mt-1 text-xl font-bold">University of Tennessee Health Science Center</h3><p class="text-slate-600">Doctor of Dental Surgery at the College of Dentistry in Memphis, Tennessee.</p></li>
+          <li class="rounded-3xl border border-sky/30 p-7 transition hover:-translate-y-1 hover:shadow-xl hover:shadow-river/10"><span class="font-semibold text-river">Residency</span><h3 class="mt-1 text-xl font-bold">University of Arkansas for Medical Sciences</h3><p class="text-slate-600">Extensive general practice residency program in Little Rock.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="bg-foam/60 py-24">
+      <div class="mx-auto grid max-w-7xl items-center gap-14 px-5 lg:grid-cols-2 lg:px-10">
+        <div class="group overflow-hidden rounded-[2.5rem] shadow-2xl shadow-deep/20" data-reveal><img src="assets/north-river-dental-office.jpg" alt="North River Dental office" loading="lazy" class="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-105"></div>
+        <div data-reveal>
+          <h2 class="text-4xl font-extrabold tracking-tight">Our practice.</h2>
+          <p class="mt-5 text-slate-600">Located in the heart of North Little Rock, our office offers state-of-the-art dental care in a caring environment. Digital x-rays, one-day crowns with special scheduling, lasers, digital photography and imaging are used daily.</p>
+          <p class="mt-4 text-slate-600">Dr. Dozier welcomes patients to a fresh approach to dentistry in a caring, Christian environment. Now taking Friday morning appointments upon request.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-slot"></div>
+  <script src="js/data.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dentist in North Little Rock & Sherwood, AR | North River Dental</title>
+  <meta name="description" content="Quality family dental care in Sherwood and North Little Rock, Arkansas. Implants, crowns, veneers, dentures, fillings, hygiene and whitening with Dr. Alexander Dozier.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS v4 (browser build). Brand tokens are defined below. -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-deep: #082b45;   /* river navy */
+      --color-river: #1478b8;  /* river blue */
+      --color-sky: #4fb3e8;    /* light water */
+      --color-foam: #eaf5fb;   /* pale background */
+      --color-sun: #ffb23e;    /* call-to-action amber */
+      --color-ink: #0c2233;    /* body text */
+      --font-display: "Bricolage Grotesque", "Trebuchet MS", sans-serif;
+      --font-sans: "Hanken Grotesk", "Segoe UI", Arial, sans-serif;
+    }
+    @layer base {
+      body { font-family: var(--font-sans); color: var(--color-ink); }
+      h1, h2, h3 { font-family: var(--font-display); }
+      :focus-visible { outline: 3px solid var(--color-sun); outline-offset: 3px; border-radius: 8px; }
+    }
+  </style>
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="bg-white text-lg antialiased">
+  <div id="site-header-slot"></div>
+
+  <main>
+
+    <!-- ============ HERO: full-screen background image slider ============ -->
+    <section id="hero" class="relative isolate flex min-h-screen items-center overflow-hidden bg-deep text-white">
+      <div id="hero-slider" class="absolute inset-0 -z-20">
+        <img class="hero-slide absolute inset-0 h-full w-full object-cover object-[65%_30%]" src="assets/dentist-xray-patient.jpg" alt="Patient reviewing an X-ray with her dental team" data-caption="Digital X-rays and imaging">
+        <img class="hero-slide absolute inset-0 h-full w-full object-cover object-[50%_20%]" src="assets/dr-alexander-dozier.jpg" alt="Dr. Alexander Dozier" data-caption="Dr. Alexander Dozier, DDS">
+        <img class="hero-slide absolute inset-0 h-full w-full object-cover" src="assets/north-river-dental-office.jpg" alt="North River Dental office in Sherwood" data-caption="7522 Highway 107, Sherwood">
+      </div>
+      <div class="absolute inset-0 -z-10 bg-linear-to-r from-deep via-deep/85 to-deep/25"></div>
+      <div class="absolute inset-x-0 bottom-0 -z-10 h-48 bg-linear-to-t from-deep/80 to-transparent"></div>
+
+      <div class="mx-auto grid w-full max-w-7xl items-center gap-12 px-5 pb-32 pt-36 lg:grid-cols-[1.25fr_.75fr] lg:px-10">
+        <div>
+          <div data-status class="rise inline-flex items-center gap-3 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-sm font-semibold backdrop-blur" style="--i:0">
+            <i class="status-dot size-2.5 rounded-full"></i><span class="status-text">Checking hours</span>
+          </div>
+          <p class="rise mt-6 text-lg text-sky" style="--i:1">Welcome to North River Dental in North Little Rock, Arkansas</p>
+          <h1 class="rise mt-3 text-balance text-5xl font-bold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl" style="--i:2">Creating beautiful, healthy smiles.</h1>
+          <p class="rise mt-6 max-w-xl text-xl leading-relaxed text-white/80" style="--i:3">A family-oriented dental office serving North Little Rock and Sherwood, with state-of-the-art equipment in a welcoming, relaxed atmosphere.</p>
+          <div class="rise mt-9 flex flex-wrap gap-4" style="--i:4">
+            <a href="#appointment" class="inline-flex items-center gap-2 rounded-full bg-sun px-7 py-4 font-bold text-deep shadow-lg shadow-amber-500/30 transition hover:-translate-y-1 hover:bg-amber-400">Request appointment <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+            <a href="tel:+15018344800" class="inline-flex items-center gap-2 rounded-full border border-white/40 bg-white/10 px-7 py-4 font-bold text-white backdrop-blur transition hover:bg-white hover:text-deep">Call (501) 834-4800</a>
+          </div>
+        </div>
+
+        <!-- Glass card: hours at a glance -->
+        <aside class="rise hidden rounded-3xl border border-white/20 bg-white/10 p-7 shadow-2xl backdrop-blur-xl lg:block" style="--i:5">
+          <h2 class="font-display text-2xl font-bold">Business hours</h2>
+          <dl class="mt-5 space-y-3 text-white/85">
+            <div data-days="1,3" class="flex justify-between border-b border-white/15 pb-3"><dt>Mon, Wed</dt><dd>7:30 am - 5:00 pm</dd></div>
+            <div data-days="2,4" class="flex justify-between border-b border-white/15 pb-3"><dt>Tue, Thu</dt><dd>8:00 am - 5:00 pm</dd></div>
+            <div data-days="5,6,0" class="flex justify-between"><dt>Fri - Sun</dt><dd>Closed</dd></div>
+          </dl>
+          <p class="mt-5 rounded-2xl bg-sun/15 p-4 text-sm text-sun">Now taking Friday morning appointments upon request.</p>
+        </aside>
+      </div>
+
+      <!-- Slider controls -->
+      <div class="absolute inset-x-0 bottom-8 mx-auto flex max-w-7xl items-center gap-6 px-5 lg:px-10">
+        <p id="hero-caption" class="hidden min-w-48 text-sm font-semibold text-white/80 sm:block"></p>
+        <div class="h-1 flex-1 overflow-hidden rounded-full bg-white/20"><div id="hero-progress" class="h-full w-0 bg-sun"></div></div>
+        <div id="hero-dots" class="flex items-center gap-2"></div>
+        <div class="flex gap-2">
+          <button id="hero-prev" aria-label="Previous slide" class="grid size-11 place-items-center rounded-full border border-white/30 bg-white/10 backdrop-blur transition hover:bg-white hover:text-deep">&larr;</button>
+          <button id="hero-next" aria-label="Next slide" class="grid size-11 place-items-center rounded-full border border-white/30 bg-white/10 backdrop-blur transition hover:bg-white hover:text-deep">&rarr;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Services marquee ============ -->
+    <div class="marquee overflow-hidden border-b border-sky/30 bg-white py-6" aria-hidden="true">
+      <div class="marquee-track flex w-max gap-14 font-display text-xl font-bold text-river">
+        <span>Dental implants</span><span>Dental crowns</span><span>Veneers</span><span>Dentures</span><span>Fillings</span><span>Dental hygiene</span><span>Teeth whitening</span>
+        <span>Dental implants</span><span>Dental crowns</span><span>Veneers</span><span>Dentures</span><span>Fillings</span><span>Dental hygiene</span><span>Teeth whitening</span>
+      </div>
+    </div>
+
+    <!-- ============ Services ============ -->
+    <section id="services" class="bg-foam/60 py-24">
+      <div class="mx-auto max-w-7xl px-5 lg:px-10">
+        <div class="max-w-2xl" data-reveal>
+          <h2 class="text-4xl font-extrabold tracking-tight sm:text-5xl">Dental procedures, explained before we start.</h2>
+          <p class="mt-5 text-slate-600">Our North Little Rock and Sherwood practice offers the latest in dental technology and techniques, so whatever your dental issue, we have the tools and know-how to treat it.</p>
+        </div>
+        <div id="service-grid" class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4"></div>
+      </div>
+    </section>
+
+    <!-- ============ Technology highlights ============ -->
+    <section class="mx-3 rounded-[2.5rem] bg-deep py-20 text-white sm:mx-6">
+      <div class="mx-auto max-w-7xl px-5 lg:px-10">
+        <h2 class="max-w-xl text-4xl font-extrabold tracking-tight sm:text-5xl" data-reveal>State-of-the-art care in a caring environment.</h2>
+        <div class="mt-12 grid gap-6 md:grid-cols-3">
+          <article data-reveal style="--i:0" class="rounded-3xl border border-white/15 bg-white/5 p-8 transition duration-300 hover:-translate-y-2 hover:bg-white/10">
+            <h3 class="text-2xl font-bold">Digital x-rays and imaging</h3>
+            <p class="mt-3 text-white/70">Digital x-rays, photography and imaging are used daily in our practice.</p>
+          </article>
+          <article data-reveal style="--i:1" class="rounded-3xl border border-white/15 bg-white/5 p-8 transition duration-300 hover:-translate-y-2 hover:bg-white/10">
+            <h3 class="text-2xl font-bold">Lasers</h3>
+            <p class="mt-3 text-white/70">Dental lasers are part of everyday treatment at North River Dental.</p>
+          </article>
+          <article data-reveal style="--i:2" class="rounded-3xl border border-white/15 bg-white/5 p-8 transition duration-300 hover:-translate-y-2 hover:bg-white/10">
+            <h3 class="text-2xl font-bold">One-day crowns</h3>
+            <p class="mt-3 text-white/70">Same-day all-ceramic crowns, with special scheduling.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Implant journey (a real sequence, so it is numbered) ============ -->
+    <section class="py-24">
+      <div class="mx-auto max-w-7xl px-5 lg:px-10">
+        <h2 class="max-w-xl text-4xl font-extrabold tracking-tight sm:text-5xl" data-reveal>What getting dental implants involves.</h2>
+        <p class="mt-5 max-w-2xl text-slate-600" data-reveal>The process requires a number of visits over several months.</p>
+        <ol id="implant-steps" class="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-4"></ol>
+      </div>
+    </section>
+
+    <!-- ============ Doctor ============ -->
+    <section id="doctor" class="bg-foam/60 py-24">
+      <div class="mx-auto grid max-w-7xl items-center gap-14 px-5 lg:grid-cols-2 lg:px-10">
+        <figure data-reveal class="group relative overflow-hidden rounded-[2.5rem] rounded-tr-[8rem] shadow-2xl shadow-deep/20">
+          <img src="assets/dr-alexander-dozier.jpg" alt="Dr. Alexander Dozier" loading="lazy" class="aspect-square w-full object-cover object-[50%_20%] transition duration-700 group-hover:scale-105">
+          <figcaption class="absolute bottom-5 left-5 rounded-2xl bg-deep/85 px-5 py-3 font-semibold text-white backdrop-blur">Dr. Alexander Dozier, DDS</figcaption>
+        </figure>
+        <div data-reveal>
+          <h2 class="text-4xl font-extrabold tracking-tight sm:text-5xl">Meet Dr. Alexander Dozier.</h2>
+          <p class="mt-5 text-slate-600">Dr. Dozier earned his bachelor's degree in biological sciences from Arkansas State University, then attended the University of Tennessee Health Science Center College of Dentistry in Memphis. He completed an extensive general practice residency at the University of Arkansas for Medical Sciences in Little Rock, with added training in fixed prosthodontics, implant therapy, surgical procedures, bone grafting and care for medically compromised patients.</p>
+          <p class="mt-4 text-slate-600">He takes an individualized approach to care, covering all facets of general dentistry: cosmetic and restorative procedures, extractions, bone grafting, implant placement and restoration, and endodontic therapy.</p>
+          <a href="meet-the-doctor.html" class="mt-8 inline-flex items-center gap-2 rounded-full bg-sun px-7 py-4 font-bold text-deep shadow-lg shadow-amber-500/30 transition hover:-translate-y-1 hover:bg-amber-400">Read his full story <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Practice ============ -->
+    <section id="practice" class="py-24">
+      <div class="mx-auto grid max-w-7xl items-center gap-14 px-5 lg:grid-cols-2 lg:px-10">
+        <div data-reveal>
+          <h2 class="text-4xl font-extrabold tracking-tight sm:text-5xl">Exceptional service. Our practice.</h2>
+          <p class="mt-5 text-slate-600">Located in the heart of North Little Rock, our office offers patients state-of-the-art dental care in a caring environment. Digital x-rays, one-day crowns with special scheduling, lasers, digital photography and imaging are used daily in our practice.</p>
+          <p class="mt-4 text-slate-600">North River Dental is a family-oriented dental office serving North Little Rock and Sherwood, Arkansas. Dr. Dozier welcomes patients to enjoy a fresh approach to dentistry in a caring, Christian environment. Now taking Friday morning appointments upon request.</p>
+        </div>
+        <div data-reveal class="group overflow-hidden rounded-[2.5rem] shadow-2xl shadow-deep/20">
+          <img src="assets/north-river-dental-office.jpg" alt="North River Dental office exterior" loading="lazy" class="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-105">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Reviews ============ -->
+    <section id="reviews" class="bg-foam/60 py-24">
+      <div class="mx-auto grid max-w-7xl items-center gap-12 px-5 lg:grid-cols-[.8fr_1.2fr] lg:px-10">
+        <div data-reveal>
+          <h2 class="text-4xl font-extrabold tracking-tight sm:text-5xl">Kind words from our patients.</h2>
+          <a class="mt-8 inline-flex items-center gap-2 rounded-full bg-sun px-7 py-4 font-bold text-deep shadow-lg shadow-amber-500/30 transition hover:-translate-y-1 hover:bg-amber-400" href="https://reviews.birdeye.com/north-river-dental-176954371919059" target="_blank" rel="noopener">Read all reviews <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        </div>
+        <div data-reveal>
+          <div id="review-card" class="relative overflow-hidden rounded-[2rem] bg-white p-8 shadow-2xl shadow-deep/10 sm:p-12">
+            <p class="text-2xl tracking-widest text-sun" aria-label="5 stars">★★★★★</p>
+            <blockquote id="review-text" class="mt-5 min-h-[7.5em] font-display text-2xl font-semibold leading-snug sm:text-3xl"></blockquote>
+            <p id="review-author" class="mt-4 font-semibold text-slate-500"></p>
+            <div class="mt-8 flex items-center gap-4">
+              <button id="review-prev" aria-label="Previous review" class="grid size-12 place-items-center rounded-full border border-sky/40 transition hover:scale-110 hover:bg-deep hover:text-white">&larr;</button>
+              <button id="review-next" aria-label="Next review" class="grid size-12 place-items-center rounded-full border border-sky/40 transition hover:scale-110 hover:bg-deep hover:text-white">&rarr;</button>
+              <span id="review-count" class="text-sm font-semibold text-slate-500"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Appointment ============ -->
+    <section id="appointment" class="mx-3 my-6 rounded-[2.5rem] bg-linear-to-br from-deep to-[#0b4468] py-20 text-white sm:mx-6">
+      <div class="mx-auto grid max-w-7xl items-start gap-12 px-5 lg:grid-cols-2 lg:px-10">
+        <div data-reveal>
+          <h2 class="text-4xl font-extrabold tracking-tight sm:text-5xl">Request an appointment.</h2>
+          <p class="mt-5 max-w-md text-white/75">Please note, this appointment request is not a guaranteed appointment. Dates and times may vary depending on our current schedule.</p>
+          <ul class="mt-8 space-y-3 font-semibold">
+            <li><a class="transition hover:text-sun" href="tel:+15018344800">(501) 834-4800</a></li>
+            <li><a class="transition hover:text-sun" href="mailto:office@northriverdentalar.com">office@northriverdentalar.com</a></li>
+            <li><a class="transition hover:text-sun" href="https://www.google.com/maps/search/?api=1&query=7522+Highway+107+Sherwood+AR+72120" target="_blank" rel="noopener">7522 Highway 107, Sherwood, AR 72120</a></li>
+          </ul>
+          <dl class="mt-8 max-w-md space-y-3 rounded-3xl border border-white/15 bg-white/5 p-6 text-white/85">
+            <div data-days="1,3" class="flex justify-between"><dt>Mon, Wed</dt><dd>7:30 am - 5:00 pm</dd></div>
+            <div data-days="2,4" class="flex justify-between"><dt>Tue, Thu</dt><dd>8:00 am - 5:00 pm</dd></div>
+            <div data-days="5,6,0" class="flex justify-between"><dt>Fri - Sun</dt><dd>Closed</dd></div>
+          </dl>
+        </div>
+
+        <form id="booking-form" data-reveal class="grid gap-5 rounded-[2rem] bg-white p-7 text-ink shadow-2xl sm:p-10">
+          <div class="grid gap-5 sm:grid-cols-2">
+            <label class="grid gap-1.5 text-sm font-semibold">Name<input name="name" required autocomplete="name" class="rounded-xl border border-sky/40 bg-slate-50 px-4 py-3.5 text-base transition focus:border-river focus:outline-none focus:ring-4 focus:ring-river/15"></label>
+            <label class="grid gap-1.5 text-sm font-semibold">Phone<input name="phone" type="tel" required autocomplete="tel" class="rounded-xl border border-sky/40 bg-slate-50 px-4 py-3.5 text-base transition focus:border-river focus:outline-none focus:ring-4 focus:ring-river/15"></label>
+          </div>
+          <label class="grid gap-1.5 text-sm font-semibold">Email<input name="email" type="email" required autocomplete="email" class="rounded-xl border border-sky/40 bg-slate-50 px-4 py-3.5 text-base transition focus:border-river focus:outline-none focus:ring-4 focus:ring-river/15"></label>
+          <fieldset class="seg grid gap-1.5 text-sm font-semibold"><legend class="mb-1.5">Are you a current patient?</legend>
+            <div class="flex gap-3">
+              <label class="relative flex-1"><input class="absolute opacity-0" type="radio" name="patient" value="Yes" checked><span class="block cursor-pointer rounded-xl border border-sky/40 py-3 text-center transition">Yes</span></label>
+              <label class="relative flex-1"><input class="absolute opacity-0" type="radio" name="patient" value="No"><span class="block cursor-pointer rounded-xl border border-sky/40 py-3 text-center transition">No</span></label>
+            </div>
+          </fieldset>
+          <label class="grid gap-1.5 text-sm font-semibold">Type of visit
+            <select name="service" class="rounded-xl border border-sky/40 bg-slate-50 px-4 py-3.5 text-base focus:border-river focus:outline-none focus:ring-4 focus:ring-river/15"><option>General dental visit</option></select>
+          </label>
+          <div class="grid gap-5 sm:grid-cols-2">
+            <label class="grid gap-1.5 text-sm font-semibold">What date would you like to be seen?<input name="date" type="date" class="rounded-xl border border-sky/40 bg-slate-50 px-4 py-3.5 text-base focus:border-river focus:outline-none focus:ring-4 focus:ring-river/15"></label>
+            <label class="grid gap-1.5 text-sm font-semibold">What time would you like?<input name="time" type="time" class="rounded-xl border border-sky/40 bg-slate-50 px-4 py-3.5 text-base focus:border-river focus:outline-none focus:ring-4 focus:ring-river/15"></label>
+          </div>
+          <label class="grid gap-1.5 text-sm font-semibold">Please explain what you would like to be seen for<textarea name="message" rows="3" class="rounded-xl border border-sky/40 bg-slate-50 px-4 py-3.5 text-base focus:border-river focus:outline-none focus:ring-4 focus:ring-river/15"></textarea></label>
+          <button type="submit" class="inline-flex items-center gap-2 rounded-full bg-sun px-7 py-4 font-bold text-deep shadow-lg shadow-amber-500/30 transition hover:-translate-y-1 hover:bg-amber-400 justify-center">Send request</button>
+          <p class="text-sm text-slate-500">This opens a pre-addressed email to the office. Press Send in your email app to deliver it.</p>
+          <p id="booking-status" class="font-semibold text-river" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-slot"></div>
+  <script src="js/data.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    /* Implant journey cards, built from data.js so the text lives in one place */
+    document.getElementById("implant-steps").innerHTML = SERVICES[0].steps.map(([title, text], i) => `
+      <li data-reveal style="--i:${i}" class="relative rounded-3xl border border-sky/30 bg-white p-7 transition duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-river/15">
+        <span class="grid size-11 place-items-center rounded-full bg-river font-display text-lg font-bold text-white">${i + 1}</span>
+        <h3 class="mt-5 text-xl font-bold">${title}</h3>
+        <p class="mt-2 text-slate-600">${text}</p>
+      </li>`).join("");
+    initReveal(); // observe the cards that were just added
+  </script>
+</body>
+</html>
